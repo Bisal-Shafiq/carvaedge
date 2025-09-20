@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* Root Variables */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #ff9f0d;
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+}
+
+/* ================= Contact Section ================= */
+.contact {
+  background-color: #0d0d0d;
+  color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 40px;
+}
+
+.contactContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.leftImageContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.profileImage {
+  width: 350px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(255, 159, 13, 0.3);
+}
+
+.infoWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.contactInfo h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.contactInfo h4 {
+  font-size: 1.1rem;
+  color: var(--primary);
+  margin: 8px 0 4px;
+}
+
+.contactInfo p {
+  font-size: 1rem;
+  color: #e0e0e0;
+  margin: 0;
+}
+
+/* Social Logos */
+.logoImages {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.logoIcon {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.logoIcon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px var(--primary);
+  background-color: #1a1a1a;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .contactContainer {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+  }
+  
+  .infoWrapper {
+    align-items: flex-start;
+  }
+}
